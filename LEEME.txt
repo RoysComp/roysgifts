@@ -1,0 +1,13 @@
+SITIO WEB SAINT VICTORIA
+
+Para visualizar:
+1. Descomprime el archivo ZIP.
+2. Abre index.html en un navegador moderno.
+
+Estructura:
+- index.html: contenido y estructura de la página.
+- css/styles.css: estilos, colores y diseño adaptable.
+- js/main.js: menú móvil y año automático del pie de página.
+- recursos_originales/: archivos originales extraídos del ZIP del usuario. Se conservaron sus nombres, carpetas y bytes originales; el código los referencia sin modificarlos.
+
+Nota: las rutas utilizadas son relativas a index.html y apuntan a los archivos de recursos_originales.
